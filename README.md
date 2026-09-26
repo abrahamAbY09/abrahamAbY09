@@ -20,17 +20,30 @@ A home for chess experiments: one hub, three live labs and two in the workshop. 
 
 ---
 
+## 🌴 Keralam Times · [keralamtimes.pages.dev](https://keralamtimes.pages.dev/)
+
+Seven games about Malayalam words, films and places, laid out like the front page of a newspaper. Four are daily puzzles that refresh at midnight IST, three can be played any time, and the whole site works in Malayalam or English with three Kerala-themed looks (Kasavu, Mural, Backwaters), each by day and by night. No sign-in: scores and streaks stay in the player's browser.
+
+| Game | What it is |
+| --- | --- |
+| **Vaakku** (വാക്ക്) | Malayalam Wordle. Each box holds a whole akshara, conjuncts and chillus included, typed on an on-screen aksharamaala and checked against a dictionary of about 326,000 words built from SMC mlmorph and Malayalam Wikipedia. |
+| **Thaaranira** (താരനിര) | Name the Malayalam film from its cast, revealed one name at a time. |
+| **Aadyam** (ആദ്യം) | Which of two films came out first? Ten pairs a day. |
+| **Katha** (കഥ) | Read the story, name the film. |
+| **Ashwamedham** (അശ്വമേധം) | Think of any Malayalam film; the game asks questions until it names it. |
+| **Antakshari helper** (അന്താക്ഷരി) | Stuck on a letter? Films that start with it, best known first. |
+| **Kerala Guesser** | Find districts, assembly constituencies, then all 1,034 local bodies on a blank map of Kerala. |
+
+`JavaScript` `Malayalam Unicode` `Python data pipelines` `Cloudflare Pages` `Node test suite`
+
+---
+
 ## 🛠️ In progress
 
 ### 🥊 IRONCLAD · 2D boxing game
 A side-on boxing game about timing, distance and stamina rather than button mashing: every action has a counter, and every punch costs stamina. Hand-written engine on an HTML5 canvas with no game framework and no art or audio files. Fighters are skeletal rigs posed from the simulation every frame, all sound is synthesised live, and the player and the AI run on exactly the same rules. The balance was tuned by running headless simulated fights, not by guesswork.
 
 `TypeScript` `Canvas` `Web Audio` `Vite` `Playwright`
-
-### 🔤 Vaakku (വാക്ക്) · Malayalam Wordle
-Wordle rebuilt for Malayalam script, where each box holds a whole akshara (conjuncts and chillus included) instead of a single letter. It has an on-screen aksharamaala keyboard, an easy and a hard mode with a colour for "right letter, wrong vowel form", a new daily word at midnight IST, and a dictionary of about 326,000 Malayalam words built from SMC mlmorph and Malayalam Wikipedia.
-
-`JavaScript` `Unicode text processing` `Node test suite`
 
 ---
 
