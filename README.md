@@ -6,9 +6,21 @@ PGDM, XLRI Jamshedpur · B.Tech, IIT Palakkad · Bengaluru, India
 
 ---
 
+## What I've shipped
+
+| Product | What it is | Traction |
+| --- | --- | --- |
+| ♟️ **[Chess Lab](https://chesslab.site)** | Chess reinvented: 19 ways to play across three labs | **1 lakh+ (100,000+) visitors** |
+| 🌴 **[Play Keralam](https://playkeralam.com)** | Malayalam games site, with new puzzles every day | **3,000 daily visitors** |
+| 📮 **[Postlytics](https://abroriginals.com)** | Instagram scheduling and auto-DMs, run from Claude | **3 production users**, private beta |
+
+<sub>Figures as of December 2026.</sub>
+
+---
+
 ## ♟️ Chess Lab · [chesslab.site](https://chesslab.site)
 
-A home for chess experiments: one hub, three live labs and two in the workshop. Each lab is its own app on its own subdomain, the whole thing runs on Cloudflare's free tier, and a small analytics service I wrote counts landings, games started and games finished for every game, so I can see which ideas hold people and which don't.
+**1 lakh+ (100,000+) visitors.** A home for chess experiments: one hub, three live labs and two in the workshop. Each lab is its own app on its own subdomain, the whole thing runs on Cloudflare's free tier, and a small analytics service I wrote counts landings, games started and games finished for every game, so I can see which ideas hold people and which don't.
 
 | Lab | What it is | Built with |
 | --- | --- | --- |
@@ -20,21 +32,31 @@ A home for chess experiments: one hub, three live labs and two in the workshop. 
 
 ---
 
-## 🌴 Keralam Times · [keralamtimes.pages.dev](https://keralamtimes.pages.dev/)
+## 🌴 Play Keralam · [playkeralam.com](https://playkeralam.com)
 
-Seven games about Malayalam words, films and places, laid out like the front page of a newspaper. Four are daily puzzles that refresh at midnight IST, three can be played any time, and the whole site works in Malayalam or English with three Kerala-themed looks (Kasavu, Mural, Backwaters), each by day and by night. No sign-in: scores and streaks stay in the player's browser.
+**3,000 daily visitors.** A free home for Malayalam games: words, films, maps, cards and 3D games set in Kerala. It started as *Keralam Times*, a seven-game puzzle page, and has since doubled in size. Daily games refresh at midnight IST, the whole site works in Malayalam or English, and there is no sign-up: progress and streaks stay in the player's browser. Also on Google Play.
 
-| Game | What it is |
+| Section | Games |
 | --- | --- |
-| **Vaakku** (വാക്ക്) | Malayalam Wordle. Each box holds a whole akshara, conjuncts and chillus included, typed on an on-screen aksharamaala and checked against a dictionary of about 326,000 words built from SMC mlmorph and Malayalam Wikipedia. |
-| **Thaaranira** (താരനിര) | Name the Malayalam film from its cast, revealed one name at a time. |
-| **Aadyam** (ആദ്യം) | Which of two films came out first? Ten pairs a day. |
-| **Katha** (കഥ) | Read the story, name the film. |
-| **Ashwamedham** (അശ്വമേധം) | Think of any Malayalam film; the game asks questions until it names it. |
-| **Antakshari helper** (അന്താക്ഷരി) | Stuck on a letter? Films that start with it, best known first. |
-| **Kerala Guesser** | Find districts, assembly constituencies, then all 1,034 local bodies on a blank map of Kerala. |
+| **Daily** | **Vaakku** (വാക്ക്), a Malayalam Wordle where each box holds a whole akshara · **Paryayam**, find five synonyms · **PSC Quiz**, ten Kerala PSC questions a day with explanations |
+| **Mollywood Mela** | **Thaaranira**, name the film from its cast · **Katha**, name it from the plot · **Aadyam**, which film came first · **Ashwamedham**, the game guesses your film · **First Look**, name it before the poster clears · **Antakshari helper** |
+| **Playhouse (3D)** | **CID Moosa**, a car chase from Thiruvananthapuram to Kasaragod · **SAT!**, hide-and-seek in a tharavad for 4 to 10 players · **Hide & Seek**, hide an object, then find your opponent's |
+| **Maps and cards** | **Kerala Guesser**, place districts, constituencies and local bodies on a blank map · **Thurupp**, the 28 card game, online or against bots |
 
-`JavaScript` `Malayalam Unicode` `Python data pipelines` `Cloudflare Pages` `Node test suite`
+`JavaScript` `3D web games` `Online multiplayer` `Malayalam Unicode` `Python data pipelines` `Cloudflare Pages, Workers and D1`
+
+---
+
+## 📮 Postlytics · [abroriginals.com](https://abroriginals.com)
+
+**3 production users, in private beta.** A creator tool that lets you run Instagram by talking to Claude. Say "schedule this reel for 9 pm" and it goes out on time; when someone comments "link", they get the link by DM.
+
+- **Publish and schedule** Instagram posts and Reels, and YouTube videos
+- **Comment → DM automation**: keyword rules, optional public replies, and triggers for story replies and mentions
+- **Inbox and insights**: comments and DMs in one place, post performance, and best times to post
+- **Built as an MCP server** on Meta's official Instagram API, with OAuth sign-in and access tokens encrypted at rest
+
+`TypeScript` `Model Context Protocol` `Instagram Graph API` `OAuth` `Cloudflare Workers, D1 and Cron` `Vitest`
 
 ---
 
@@ -57,7 +79,7 @@ A side-on boxing game about timing, distance and stamina rather than button mash
 
 ## Toolbox
 
-TypeScript · React · three.js · Web Audio · Cloudflare Workers, Durable Objects and D1 · Stockfish · Python · Playwright · Vitest · AI coding agents
+TypeScript · React · three.js · Web Audio · Cloudflare Workers, Durable Objects and D1 · Stockfish · MCP · Instagram Graph API · Python · Playwright · Vitest · AI coding agents
 
 Most of my code lives in private repositories. Everything above is live or playable, and I'm happy to walk through any of it.
 
