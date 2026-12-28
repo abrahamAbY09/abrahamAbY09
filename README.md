@@ -60,15 +60,6 @@ PGDM, XLRI Jamshedpur · B.Tech, IIT Palakkad · Bengaluru, India
 
 ---
 
-## 🛠️ In progress
-
-### 🥊 IRONCLAD · 2D boxing game
-A side-on boxing game about timing, distance and stamina rather than button mashing: every action has a counter, and every punch costs stamina. Hand-written engine on an HTML5 canvas with no game framework and no art or audio files. Fighters are skeletal rigs posed from the simulation every frame, all sound is synthesised live, and the player and the AI run on exactly the same rules. The balance was tuned by running headless simulated fights, not by guesswork.
-
-`TypeScript` `Canvas` `Web Audio` `Vite` `Playwright`
-
----
-
 ## Other things I've built
 
 - A Python/Pygame chess app with Stockfish and a Hand-and-Brain mode
